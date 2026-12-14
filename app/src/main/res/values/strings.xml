@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dimobox ISO Maker</string>
+    <string name="author">by Dimobox</string>
+    <string name="tagline">Файлы и папки → образ .iso (ISO 9660 + Joliet)</string>
+
+    <string name="section_sources">Что положить в образ</string>
+    <string name="add_files">Файлы</string>
+    <string name="add_folder">Папка</string>
+    <string name="clear">Очистить</string>
+    <string name="empty_hint">Добавь файлы или папку — например, папку с игрой для эмулятора.</string>
+    <string name="contents_to_root">Содержимое папок — сразу в корень образа</string>
+    <string name="folder_info">папка · %1$d файл(ов) · %2$s</string>
+    <string name="summary">Итого: %1$d файл(ов), %2$s</string>
+    <string name="scanning">Сканирую…</string>
+    <string name="scanning_n">Сканирую… найдено файлов: %1$d</string>
+    <string name="read_error">Не удалось прочитать: %1$s</string>
+    <string name="remove">Убрать</string>
+
+    <string name="section_image">Образ</string>
+    <string name="label_hint">Метка тома (имя диска)</string>
+    <string name="create">Создать ISO</string>
+    <string name="cancel">Отмена</string>
+    <string name="progress_line">%1$.1f%%  ·  %2$s из %3$s</string>
+    <string name="wait_building">Дождись окончания сборки образа</string>
+    <string name="done_long">Готово! %1$s\nРазмер: %2$s</string>
+    <string name="done_short">Готово: %1$s</string>
+    <string name="error_long">Ошибка: %1$s</string>
+    <string name="error_short">Ошибка: %1$s</string>
+    <string name="cancelled">Создание образа отменено</string>
+    <string name="short_files">Внимание: файлов, прочитанных не полностью: %1$d (дополнены нулями)</string>
+    <string name="share">Поделиться</string>
+    <string name="share_target">В ISO (Dimobox)</string>
+
+    <string name="section_author">Автор — Dimobox</string>
+    <string name="author_text">Канал про эмуляцию: тесты, сборки, гайды. Подписывайся!</string>
+    <string name="telegram">Telegram</string>
+    <string name="youtube">YouTube</string>
+    <string name="boosty">Поддержать на Boosty</string>
+    <string name="version_line">Dimobox ISO Maker v%1$s</string>
+
+    <string name="notif_channel">Создание ISO</string>
+    <string name="notif_preparing">Подготовка образа…</string>
+
+    <string name="url_telegram" translatable="false">https://t.me/dimobox_official</string>
+    <string name="url_youtube" translatable="false">https://youtube.com/@dimabox_tests?si=Slzx9PTue9cycz_p</string>
+    <string name="url_boosty" translatable="false">https://boosty.to/dimobox</string>
+</resources>

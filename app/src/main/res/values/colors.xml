@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0F1120</color>
+    <color name="card">#1A1D35</color>
+    <color name="card_stroke">#2A2E52</color>
+    <color name="accent">#8B6CFF</color>
+    <color name="accent_dark">#5B3FD9</color>
+    <color name="cyan">#4FD6FF</color>
+    <color name="text">#EEF0FF</color>
+    <color name="text_dim">#9BA0C8</color>
+    <color name="folder">#FFB82E</color>
+    <color name="telegram">#2AABEE</color>
+    <color name="youtube">#FF3B3B</color>
+    <color name="boosty">#F15F2C</color>
+    <color name="icon_bg">#1E1B4B</color>
+    <color name="icon_bg2">#2D2A6E</color>
+</resources>

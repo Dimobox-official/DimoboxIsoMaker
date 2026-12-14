@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.dimobox.isomaker'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.dimobox.isomaker"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            // подписываем debug-ключом, чтобы APK ставился сразу
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions { jvmTarget = '17' }
+
+    testOptions {
+        unitTests.all {
+            if (project.hasProperty('isoOut')) systemProperty 'iso.out', project.property('isoOut')
+            if (project.hasProperty('isoBig')) systemProperty 'iso.big', 'true'
+            testLogging { showStandardStreams = true }
+        }
+    }}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.activity:activity-ktx:1.8.2'
+    testImplementation 'junit:junit:4.13.2'
+}
